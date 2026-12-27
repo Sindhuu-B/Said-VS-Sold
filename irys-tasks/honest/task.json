@@ -1,0 +1,12 @@
+{
+  "title": "Said vs Sold: Everything matches",
+  "instructions": "You have two documents. \"Promises\" is what a seller told a buyer. \"Papers\" is what the buyer signed.\nList every promise. For each one give: the exact quote, the exact clause it relates to with its clause number, and one label: different, matches, missing, or check.\nDo not guess. If the papers do not cover a promise, label it missing.",
+  "work_type": "analyze",
+  "deliverables": [
+    {
+      "type": "memo",
+      "file_name": "findings.md",
+      "description": "Every promise, its clause and a label"
+    }
+  ]
+}

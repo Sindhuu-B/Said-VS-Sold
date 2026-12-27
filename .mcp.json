@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "blackboard": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["node_modules/@iqidis/blackboard-mcp/dist/index.js"]
+    }
+  }
+}
