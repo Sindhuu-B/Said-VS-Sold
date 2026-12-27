@@ -6,7 +6,7 @@
 
 Said vs Sold helps people in India who were sold insurance or a loan. It puts each promise beside the exact clause, shows how many days are left to act, and drafts the letter.
 
-**Live app:** coming soon | **Demo video:** coming soon
+**Live app:** https://said-vs-sold.vercel.app/ 
 
 ![Said vs Sold result page: four promises do not match the policy](docs/result.png)
 
